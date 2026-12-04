@@ -1,0 +1,6 @@
+{
+  "name": "Nurul Quran",
+  "description": "Foundational native Android Qur'an learning application for children and adults supporting Arabic, Hausa, and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
