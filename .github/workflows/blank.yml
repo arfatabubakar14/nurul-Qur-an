@@ -7,7 +7,7 @@
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Build Nurul Quran APK
+      - name:  Nurul Quran Android APK Build
         run: |
           chmod +x gradlew
           ./gradlew :app:assembleDebug
